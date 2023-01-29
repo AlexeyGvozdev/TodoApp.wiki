@@ -8,3 +8,4 @@
 
 
 Автор https://github.com/NatalyTsivileva
+![image](https://user-images.githubusercontent.com/104390065/215346028-0bf27634-85ec-46a5-9777-7fdab13060e2.png)
