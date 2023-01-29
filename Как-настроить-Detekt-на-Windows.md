@@ -3,22 +3,21 @@
 
 2. Создаем среду: 
  - на иконке "Этот компьютер" жмем пкм, выбираем "свойство"
- - жмем на кнопку "Дополнительные параметры системы" ![Дополнительные параметры системы](https://disk.yandex.ru/i/KjzQG-2xMdS6Ig)
- - в новом окне жмем "Переменные среды" ![Переменные среды](https://disk.yandex.ru/i/-s3hHzL6lSaCnA)
+ - жмем на кнопку "Дополнительные параметры системы" 
+ - в новом окне жмем "Переменные среды" 
  - затем в разделе "Системные перем." жмем кнопку "создать"
  - в графе имя перемен. вводим "JAVA_HOME", в графе значение перемен. указываем путь где лежит jdk 
- - сохраняем ![Создание перемен.](https://disk.yandex.ru/i/L5bQ-zWC-yUDhw)
+ - сохраняем 
 
 3. Настраиваем студию:
- - проходим по пути File -> Project Structure -> SDK Location -> Gradle Settings ![android studio](https://disk.yandex.ru/i/QxZ4XNWodlKa2A)
+ - проходим по пути File -> Project Structure -> SDK Location -> Gradle Settings 
  - графу "Gradle user home" оставляем пустым!!
- -  в графе "Gradle JDK" ![gradle jdk1](https://disk.yandex.ru/i/Ufa7FChs7bSMXw) ![gradle jdk 2](https://disk.yandex.ru/i/EQ1u6QUhNT69Mg)
+ -  в графе "Gradle JDK" 
  - перезапускаем студию
 
 4. как пользоваться:
  - открываем "Terminal"
  - вводим команду -> ./gradlew detektAll 
-(![terminal](https://disk.yandex.ru/i/ed4UPS9aZFw00A))
 
 фото тут: https://disk.yandex.ru/d/1k-FU99Y9dkAkQ
 
