@@ -11,8 +11,7 @@
 
 3. Настраиваем студию:
  - проходим по пути File -> Project Structure -> SDK Location -> Gradle Settings ![android studio](https://disk.yandex.ru/i/QxZ4XNWodlKa2A)
- - в графе "Gradle User Home"  указываем путь до jdk ![gradle jdk](https://disk.yandex.ru/i/D-vdUSRl-wz5tA)
- - так же указываем путь в графе "Gradle JDK" ![gradle jdk1](https://disk.yandex.ru/i/Ufa7FChs7bSMXw) ![gradle jdk 2](https://disk.yandex.ru/i/EQ1u6QUhNT69Mg)
+ -  в графе "Gradle JDK" ![gradle jdk1](https://disk.yandex.ru/i/Ufa7FChs7bSMXw) ![gradle jdk 2](https://disk.yandex.ru/i/EQ1u6QUhNT69Mg)
  - перезапускаем студию
 
 4. как пользоваться:
