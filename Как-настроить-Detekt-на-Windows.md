@@ -19,3 +19,5 @@
  - открываем "Terminal"
  - вводим команду -> ./gradlew detektAll![terminal](https://disk.yandex.ru/i/ed4UPS9aZFw00A)
 
+фото тут: https://disk.yandex.ru/d/1k-FU99Y9dkAkQ
+
